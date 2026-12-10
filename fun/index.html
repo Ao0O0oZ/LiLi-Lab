@@ -28,13 +28,92 @@
     </div>
   </header>
   <main id="main">
-<div class="wrap page"><div class="page-title"><h1>Lab Life</h1></div>
+    <div class="wrap page lab-life">
+      <div class="page-title"><h1>Lab Life</h1></div>
 
-        <section><h2>Lab photos</h2><div class="gallery">
-          <figure><img src="../assets/images/lab-life/lab-2025.jpg" alt="Li Lab members in the March 2025 group photo"><figcaption>Lab photo in March 2025</figcaption></figure>
-          <figure><img src="../assets/images/lab-life/lab-2024.jpg" alt="Li Lab members in the March 2024 group photo"><figcaption>Lab photo in March 2024</figcaption></figure>
-        </div></section>
-</div>
+      <nav class="lab-life-nav" aria-label="Photo categories">
+        <a href="#birthdays">Birthdays</a>
+        <a href="#holidays">Holidays</a>
+        <a href="#retreats">Retreats</a>
+        <a href="#group-photos">Group Photos</a>
+      </nav>
+
+      <section class="lab-life-section" id="birthdays" aria-labelledby="birthdays-title">
+        <h2 id="birthdays-title">Birthdays</h2>
+        <div class="lab-life-grid">
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2026-birthday-peiquan-sijie.jpg" width="4096" height="3072" alt="" decoding="async">
+            <span class="lab-life-caption">Peiquan Huang and Sijie Diao’s birthday celebration, 2026</span>
+          </button>
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2025-birthday-simin.jpg" width="4096" height="3072" alt="" decoding="async">
+            <span class="lab-life-caption">Simin Liu’s birthday celebration, 2025</span>
+          </button>
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2025-birthday-li-hou.jpg" width="5712" height="4284" alt="" loading="lazy" decoding="async">
+            <span class="lab-life-caption">Li Hou’s birthday celebration, 2025</span>
+          </button>
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2024-birthday-jianing.jpg" width="4096" height="3072" alt="" loading="lazy" decoding="async">
+            <span class="lab-life-caption">Jianing Gao’s birthday celebration, 2024</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="lab-life-section" id="holidays" aria-labelledby="holidays-title">
+        <h2 id="holidays-title">Holidays</h2>
+        <div class="lab-life-grid">
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2026-teachers-day.jpg" width="4080" height="3072" alt="" loading="lazy" decoding="async">
+            <span class="lab-life-caption">Teachers’ Day, 2026</span>
+          </button>
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2026-spring-festival.jpg" width="4096" height="3072" alt="" loading="lazy" decoding="async">
+            <span class="lab-life-caption">Spring Festival, 2026</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="lab-life-section" id="retreats" aria-labelledby="retreats-title">
+        <h2 id="retreats-title">Retreats</h2>
+        <div class="lab-life-grid">
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2026-fall-retreat.jpg" width="4080" height="3060" alt="" loading="lazy" decoding="async">
+            <span class="lab-life-caption">Fall retreat, 2026</span>
+          </button>
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2026-spring-retreat.jpg" width="4096" height="3072" alt="" loading="lazy" decoding="async">
+            <span class="lab-life-caption">Spring retreat, 2026</span>
+          </button>
+          <button class="lab-life-photo lab-life-photo-portrait" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2025-fall-retreat.jpg" width="3072" height="4096" alt="" loading="lazy" decoding="async">
+            <span class="lab-life-caption">Fall retreat, 2025</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="lab-life-section" id="group-photos" aria-labelledby="group-photos-title">
+        <h2 id="group-photos-title">Group Photos</h2>
+        <div class="lab-life-grid lab-life-grid-groups">
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2025-group.jpg" width="1680" height="1120" alt="" loading="lazy" decoding="async">
+            <span class="lab-life-caption">Group photo, March 2025</span>
+          </button>
+          <button class="lab-life-photo" type="button" aria-haspopup="dialog">
+            <img src="../assets/images/lab-life/2024-group.jpg" width="1680" height="1120" alt="" loading="lazy" decoding="async">
+            <span class="lab-life-caption">Group photo, March 2024</span>
+          </button>
+        </div>
+      </section>
+    </div>
+    <dialog class="lab-life-preview" aria-labelledby="lab-life-preview-caption">
+      <form method="dialog" class="lab-life-preview-controls">
+        <button class="lab-life-preview-close" type="submit" aria-label="Close photo preview" autofocus>×</button>
+      </form>
+      <figure>
+        <figcaption id="lab-life-preview-caption"></figcaption>
+      </figure>
+    </dialog>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-row">
